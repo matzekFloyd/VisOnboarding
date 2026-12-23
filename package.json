@@ -32,7 +32,7 @@
   "devDependencies": {
     "@fullhuman/postcss-purgecss": "^2.3.0",
     "@tailwindcss/custom-forms": "^0.2.1",
-    "cssnano": "^8.0.2",
+    "cssnano": "^10.2.0",
     "postcss-cli": "^11.0.1",
     "postcss-preset-env": "^11.5.1",
     "prop-types": "latest",
